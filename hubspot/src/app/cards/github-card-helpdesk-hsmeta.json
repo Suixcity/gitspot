@@ -1,0 +1,11 @@
+{
+  "uid": "GitHubCardHelpdesk",
+  "type": "card",
+  "config": {
+    "name": "Git-Spot (Help Desk)",
+    "description": "View and manage GitHub issues, commits, and PRs",
+    "entrypoint": "/app/cards/github-card.jsx",
+    "location": "helpdesk.sidebar",
+    "objectTypes": ["TICKET"]
+  }
+}

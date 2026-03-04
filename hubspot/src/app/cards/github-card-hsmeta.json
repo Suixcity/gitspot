@@ -1,0 +1,11 @@
+{
+  "uid": "GitHubCard",
+  "type": "card",
+  "config": {
+    "name": "Git-Spot",
+    "description": "View and manage GitHub issues, commits, and PRs",
+    "entrypoint": "/app/cards/github-card.jsx",
+    "location": "crm.record.sidebar",
+    "objectTypes": ["TICKET"]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "uid": "git_spot_app",
+  "type": "app",
+  "config": {
+    "description": "GitHub integration for HubSpot - Create issues, track commits, and sync comments directly from tickets",
+    "name": "Git-Spot",
+    "logo":"/app/Git-hub.png",
+    "distribution": "private",
+    "auth": {
+      "type": "static",
+      "requiredScopes": [
+        "crm.objects.contacts.read",
+        "crm.objects.companies.read",
+        "tickets",
+        "files",
+        "files.ui_hidden.read",
+        "sales-email-read",
+        "transactional-email",
+        "marketing-email",
+        "forms",
+        "social",
+        "conversations.read",
+        "conversations.custom_channels.read",
+        "communication_preferences.read",
+        "analytics.behavioral_events.send",
+        "behavioral_events.event_definitions.read_write",
+        "oauth"
+      ],
+      "optionalScopes": [],
+      "conditionallyRequiredScopes": []
+    },
+    "permittedUrls": {
+      "fetch": [
+        "https://us-central1-YOUR_GCP_PROJECT_ID.cloudfunctions.net"
+      ],
+      "iframe": [],
+      "img": [
+        "https://avatars.githubusercontent.com"
+      ]
+    },
+    "support": {
+      "supportEmail": "your-support-email@example.com",
+      "documentationUrl": "https://github.com",
+      "supportUrl": "https://github.com",
+      "supportPhone": ""
+    }
+  }
+}

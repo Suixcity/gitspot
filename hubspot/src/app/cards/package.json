@@ -1,0 +1,9 @@
+{
+  "name": "git-spot-github-card",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@hubspot/ui-extensions": "^0.11.6",
+    "react": "^18.2.0"
+  }
+}
